@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Leather Jacket",
+    "description": "Premium leather jacket with modern design",
+    "price": 199.99,
+    "discount_price": 179.99,
+    "category_id": 1,
+    "stock": 15,
+    "featured": true,
+    "image_url": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&h=800&fit=crop"
+  },
+  {
+    "name": "Running Shoes",
+    "description": "Comfortable running shoes with cushioning",
+    "price": 89.99,
+    "discount_price": 79.99,
+    "category_id": 2,
+    "stock": 50,
+    "featured": true,
+    "image_url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop"
+  },
+  {
+    "name": "Winter Boots",
+    "description": "Warm winter boots for cold weather",
+    "price": 129.99,
+    "discount_price": null,
+    "category_id": 2,
+    "stock": 30,
+    "featured": false,
+    "image_url": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&h=800&fit=crop"
+  }
+]
+
