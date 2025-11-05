@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: super_shop
+  labels:
+    app: super_shop
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: super_shop
+  template:
+    metadata:
+      labels:
+        app: super_shop
+    spec:
+      containers:
+      - name: super_shop
+        image: mamun723/super_shop:latest
+        ports:
+        - containerPort: 3000

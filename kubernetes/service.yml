@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: super_shop
+  labels:
+    app: super_shop
+spec:
+  type: NodePort
+  ports:
+  - port: 3000
+    targetPort: 3000
+    nodePort: 30001
+  selector:
+    app: super_shop
